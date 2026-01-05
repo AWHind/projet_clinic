@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "6muwY67ikM3NJKsKi5rfGZQxu/PZbcfV/WJaablcrBY=",
+  "Source": "MediClinic.API",
+  "BasePath": "_content/MediClinic.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
